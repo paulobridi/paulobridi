@@ -1,9 +1,6 @@
 <div align="center">
 
-# Paulo Ricardo Bridi
-
-**Product Builder · AI-Assisted Software Engineering**  
-Engenheiro de Produção · Graduando em Ciência da Computação
+<img src="./banner.jpg" alt="Paulo Ricardo Bridi — Product Builder & AI-Assisted Software Engineering" width="100%" />
 
 <p>
   <a href="https://erudiva.evoluaestudos.com.br"><img src="https://img.shields.io/badge/Erudiva%20em%20Produção-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Erudiva em Produção" /></a>
@@ -20,12 +17,12 @@ Projeto, arquiteto, reviso e coloco software real em produção combinando funda
 <table>
   <tr>
     <td>
-      <h3>Erudiva Estudos &nbsp;<code>🟢 Em produção · 119+ PRs validados em CI</code></h3>
+      <h3>Erudiva Estudos</h3>
+      <p><code>🟢 Em produção · 119+ PRs validados em CI</code></p>
       <p>
         SaaS EdTech que transforma PDFs extensos em blocos de estudo, questões inéditas auditadas por motor <strong>multi-LLM</strong> (com <em>prompt caching</em> e failover) e Revisões Cirúrgicas em PDF A4.
       </p>
       <p>
-        <strong>Engenharia:</strong>
         <code>Python</code> <code>FastAPI</code> <code>JS / PWA Offline</code> <code>IndexedDB</code> <code>Paridade SQLite/PostgreSQL</code> <code>Railway</code> <code>Kiwify</code> <code>Resend</code>
       </p>
       <p>
@@ -91,7 +88,8 @@ Projeto, arquiteto, reviso e coloco software real em produção combinando funda
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>ORBIS &nbsp;<code>🟣 Projeto pessoal · Arquitetura Híbrida</code></h3>
+      <h3>ORBIS</h3>
+      <p><code>🟣 Projeto pessoal · Arquitetura Híbrida</code></p>
       <p>
         Sistema pessoal de arquitetura híbrida em 6 camadas (<em>offline-first</em> com integração opt-in à Gemini API) e interface HUD dedicada.
       </p>
