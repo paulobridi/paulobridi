@@ -1,37 +1,161 @@
+<div align="center">
+
 # Paulo Ricardo Bridi
 
-**Product Builder & AI-Assisted Software Engineering**  
+**Product Builder · AI-Assisted Software Engineering**  
 Engenheiro de Produção · Graduando em Ciência da Computação
+
+<p>
+  <a href="https://erudiva.evoluaestudos.com.br"><img src="https://img.shields.io/badge/Erudiva%20em%20Produção-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Erudiva em Produção" /></a>
+  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/paulobridi"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+</div>
 
 Projeto, arquiteto, reviso e coloco software real em produção combinando fundamentos de engenharia com **desenvolvimento assistido por IA e orquestração de agentes**. Uso LLMs para acelerar implementação e iteração — mantendo responsabilidade humana integral sobre arquitetura, revisão de pull requests, testes automatizados, segurança e operação em produção.
 
-## Projetos em Produção & Portfólio
+## Projeto em Destaque
 
-| Projeto | O que resolve | Stack & Engenharia | Links |
-| :--- | :--- | :--- | :--- |
-| **Erudiva Estudos** | SaaS EdTech em produção com **119+ PRs validados em CI**. Converte PDFs extensos em blocos de estudo, questões inéditas auditadas por motor multi-LLM (com prompt caching e failover) e Revisões Cirúrgicas em PDF A4. | Python, FastAPI, JS/PWA offline, IndexedDB, paridade SQLite/PostgreSQL, Railway, Kiwify, Resend | [Produção](https://erudiva.evoluaestudos.com.br) · [Repositório](https://github.com/paulobridi/Erudiva) |
-| **Rumo ao Mundo Planejador** | Web app/PWA em produção para planejamento de viagens de estrada com 5 perfis dedicados (Moto, Carro/4x4, Motorhome, Bicicleta e Mochileiro). | JavaScript, HTML/CSS, PWA, Supabase (PostgreSQL), Kiwify | [Produção](https://planejador.rumoaomundo.com.br) |
-| **CiberNexo** | Plataforma multi-curso de ensino técnico aprofundado (Cibersegurança, Bancos de Dados & SQL, Física Quântica & Cosmologia, Engenharia de Dados & BI e Computação Quântica) com Hub unificado. | JavaScript, HTML/CSS, SQLite local, Vercel, Supabase | *Em desenvolvimento ativo* |
-| **Tudo é Mental** | Plataforma web em produção com painel administrativo, endurecimento de segurança via CSP pública e rotina automatizada de backup externo. | Python, SQLite (WAL), Railway, CSP, automação de backups | [Produção](https://tudoehmental.com.br) |
-| **Sentinela Quant** | Aplicação de análise quantitativa estruturada com code-splitting sob demanda, suíte E2E e validação automatizada de acessibilidade WCAG 2.2 AA. | JavaScript, Playwright (E2E), WCAG 2.2 AA, code-splitting | [Repositório](https://github.com/paulobridi/sentinela-quant) |
-| **ORBIS** | Sistema pessoal de arquitetura híbrida em 6 camadas (offline-first com integração opt-in à Gemini API) e interface HUD dedicada. | Python, arquitetura offline-first, Gemini API | *Projeto privado / pessoal* |
+<table>
+  <tr>
+    <td>
+      <h3>Erudiva Estudos &nbsp;<code>🟢 Em produção · 119+ PRs validados em CI</code></h3>
+      <p>
+        SaaS EdTech que transforma PDFs extensos em blocos de estudo, questões inéditas auditadas por motor <strong>multi-LLM</strong> (com <em>prompt caching</em> e failover) e Revisões Cirúrgicas em PDF A4.
+      </p>
+      <p>
+        <strong>Engenharia:</strong>
+        <code>Python</code> <code>FastAPI</code> <code>JS / PWA Offline</code> <code>IndexedDB</code> <code>Paridade SQLite/PostgreSQL</code> <code>Railway</code> <code>Kiwify</code> <code>Resend</code>
+      </p>
+      <p>
+        <a href="https://erudiva.evoluaestudos.com.br"><strong>Acessar produção →</strong></a> &nbsp;·&nbsp;
+        <a href="https://github.com/paulobridi/Erudiva"><strong>Ver repositório →</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+## Outros Projetos & Portfólio
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Rumo ao Mundo Planejador</h3>
+      <p><code>🟢 Em produção</code></p>
+      <p>
+        Web app/PWA para planejamento de viagens de estrada com 5 perfis dedicados (Moto, Carro/4x4, Motorhome, Bicicleta e Mochileiro).
+      </p>
+      <p>
+        <code>JavaScript</code> <code>PWA</code> <code>Supabase</code> <code>PostgreSQL</code> <code>Kiwify</code>
+      </p>
+      <p>
+        <a href="https://planejador.rumoaomundo.com.br"><strong>Acessar produção →</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Tudo é Mental</h3>
+      <p><code>🟢 Em produção</code></p>
+      <p>
+        Plataforma web em produção no Railway com painel administrativo, SQLite em modo WAL, política CSP pública e rotina automatizada de backup externo.
+      </p>
+      <p>
+        <code>Python</code> <code>SQLite WAL</code> <code>Railway</code> <code>CSP</code> <code>Backup Automatizado</code>
+      </p>
+      <p>
+        <a href="https://tudoehmental.com.br"><strong>Acessar produção →</strong></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Sentinela Quant</h3>
+      <p><code>🔵 Open Source</code></p>
+      <p>
+        Aplicação de análise quantitativa estruturada com code-splitting sob demanda, suíte de testes E2E e validação automatizada de acessibilidade WCAG 2.2 AA.
+      </p>
+      <p>
+        <code>JavaScript</code> <code>Playwright E2E</code> <code>WCAG 2.2 AA</code> <code>Code-Splitting</code>
+      </p>
+      <p>
+        <a href="https://github.com/paulobridi/sentinela-quant"><strong>Ver repositório →</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>CiberNexo</h3>
+      <p><code>🔵 Em desenvolvimento ativo</code></p>
+      <p>
+        Plataforma multi-curso de ensino técnico aprofundado (Cibersegurança, Bancos de Dados &amp; SQL, Física Quântica, Engenharia de Dados &amp; BI e Computação Quântica) com Hub unificado.
+      </p>
+      <p>
+        <code>JavaScript</code> <code>SQLite local</code> <code>Vercel</code> <code>Supabase</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>ORBIS &nbsp;<code>🟣 Projeto pessoal · Arquitetura Híbrida</code></h3>
+      <p>
+        Sistema pessoal de arquitetura híbrida em 6 camadas (<em>offline-first</em> com integração opt-in à Gemini API) e interface HUD dedicada.
+      </p>
+      <p>
+        <code>Python</code> <code>Offline-First</code> <code>6 Camadas</code> <code>Gemini API</code> <code>HUD</code>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## Como eu trabalho com IA
 
-Adoto **AI-Assisted Software Engineering** com transparência e critérios de produção — o código gerado por agentes passa pelo mesmo rigor exigido de qualquer contribuição em equipe:
+```mermaid
+flowchart LR
+    A["1. Especificação<br/>Arquitetura e Contratos"] --> B["2. Orquestração IA<br/>Escopo Fechado"]
+    B --> C["3. Revisão de PR<br/>Diffs e Segurança"]
+    C --> D["4. Qualidade e CI<br/>Testes E2E e WCAG"]
+    D --> E["5. Produção<br/>Railway / Vercel"]
+```
 
-1. **Especificação e arquitetura primeiro:** defino modelo de dados, contratos de API, limites de escopo e critérios de aceite antes de gerar código.
-2. **Orquestração com escopo fechado:** quebro entregas em tarefas pequenas e verificáveis, evitando mudanças amplas sem rastreabilidade.
-3. **Revisão crítica de PRs:** leio e valido diffs, regras de negócio, tratamento de erros, segurança (CSP, webhooks, autenticação) e paridade entre ambientes.
-4. **Qualidade automatizada e CI/CD:** testes unitários/E2E (Playwright), checagens de acessibilidade, pipelines de CI e deploy contínuo (Railway/Vercel) com foco em estabilidade e rollback seguro.
+- **Arquitetura antes do código:** modelo de dados, contratos de API e critérios de aceite definidos antes de acionar agentes.
+- **Revisão crítica real:** todo diff gerado por IA é auditado quanto a regras de negócio, tratamento de erros, segurança (CSP, webhooks, autenticação) e paridade de banco.
+- **Entrega contínua com rede de segurança:** pipelines de CI, testes automatizados (Playwright), acessibilidade (WCAG 2.2 AA) e deploys controlados.
 
 ## Stack Técnica
 
-- **Backend & Dados:** Python, FastAPI, SQL, SQLite (WAL), PostgreSQL, Supabase
-- **Frontend & Offline-First:** JavaScript, HTML5, CSS3, PWA, IndexedDB
-- **IA & Orquestração:** OpenAI API, Gemini API, roteamento multi-LLM, prompt caching e failover
-- **Infraestrutura, CI/CD & Integrações:** Git, GitHub Actions, Railway, Vercel, Cloudflare, webhooks de pagamento (Kiwify), e-mail transacional (Resend)
-- **Qualidade:** Playwright (E2E), validação WCAG 2.2 AA, revisão de PRs
+<p>
+  <strong>Backend &amp; Dados</strong><br/>
+  <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite%20WAL-161B22?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite WAL" />
+  <img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+</p>
+
+<p>
+  <strong>Frontend &amp; Offline-First</strong><br/>
+  <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/PWA%20%2F%20IndexedDB-161B22?style=flat-square" alt="PWA / IndexedDB" />
+</p>
+
+<p>
+  <strong>IA &amp; Qualidade</strong><br/>
+  <img src="https://img.shields.io/badge/OpenAI%20API-161B22?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Gemini%20API-161B22?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/Playwright%20E2E-161B22?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright E2E" />
+  <img src="https://img.shields.io/badge/WCAG%202.2%20AA-161B22?style=flat-square" alt="WCAG 2.2 AA" />
+</p>
+
+<p>
+  <strong>Infraestrutura, CI/CD &amp; Integrações</strong><br/>
+  <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Railway-161B22?style=flat-square&logo=railway&logoColor=white" alt="Railway" />
+  <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Cloudflare-161B22?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Kiwify%20Webhooks-161B22?style=flat-square" alt="Kiwify Webhooks" />
+  <img src="https://img.shields.io/badge/Resend-161B22?style=flat-square" alt="Resend" />
+</p>
 
 ## Formação & Certificados
 
@@ -54,10 +178,7 @@ Adoto **AI-Assisted Software Engineering** com transparência e critérios de pr
 
 </details>
 
-## Contato
-
-- **GitHub:** [github.com/paulobridi](https://github.com/paulobridi)
-- **LinkedIn:** [linkedin.com/in/SEU-USUARIO](https://www.linkedin.com/in/SEU-USUARIO)
+<br/>
 
 <p align="center">
   <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExazZ3OGtuZTEzbnJkZmVpeWRweTZ1dzg3d2hxc2hmMW5yYngxNXNldSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JIX9t2j0ZTN9S/giphy.gif" width="180" alt="Gato digitando no notebook" />
