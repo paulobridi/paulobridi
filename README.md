@@ -30,7 +30,7 @@ Projeto, arquiteto, reviso e coloco software real em produção combinando funda
       </p>
       <p>
         <a href="https://erudiva.evoluaestudos.com.br"><strong>Acessar produção →</strong></a> &nbsp;·&nbsp;
-        <a href="https://github.com/paulobridi/Erudiva"><strong>Ver repositório →</strong></a>
+        <span>🔒 Repositório privado (SaaS comercial)</span>
       </p>
     </td>
   </tr>
@@ -70,15 +70,12 @@ Projeto, arquiteto, reviso e coloco software real em produção combinando funda
   <tr>
     <td width="50%" valign="top">
       <h3>Sentinela Quant</h3>
-      <p><code>🔵 Open Source</code></p>
+      <p><code>🔒 Repositório privado</code></p>
       <p>
         Aplicação de análise quantitativa estruturada com code-splitting sob demanda, suíte de testes E2E e validação automatizada de acessibilidade WCAG 2.2 AA.
       </p>
       <p>
         <code>JavaScript</code> <code>Playwright E2E</code> <code>WCAG 2.2 AA</code> <code>Code-Splitting</code>
-      </p>
-      <p>
-        <a href="https://github.com/paulobridi/sentinela-quant"><strong>Ver repositório →</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -159,8 +156,12 @@ flowchart LR
 
 ## Formação & Certificados
 
+<img align="right" width="280" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExazZ3OGtuZTEzbnJkZmVpeWRweTZ1dzg3d2hxc2hmMW5yYngxNXNldSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JIX9t2j0ZTN9S/giphy.gif" alt="Gato digitando no notebook" />
+
 - **Engenharia de Produção** (graduado)
 - **Ciência da Computação** (graduando — Gran Faculdade)
+
+<br>
 
 <details>
 <summary>Ver certificados (IA, Machine Learning e GitHub)</summary>
@@ -178,8 +179,4 @@ flowchart LR
 
 </details>
 
-<br/>
-
-<p align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExazZ3OGtuZTEzbnJkZmVpeWRweTZ1dzg3d2hxc2hmMW5yYngxNXNldSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JIX9t2j0ZTN9S/giphy.gif" width="180" alt="Gato digitando no notebook" />
-</p>
+<br clear="both" />
