@@ -102,15 +102,15 @@ Projeto, arquiteto, reviso e coloco software real em produção combinando funda
 
 ## Como eu trabalho com IA
 
-<table>
-  <tr>
-    <td align="center" width="20%"><strong>1. Especificação</strong><br/><sub>Arquitetura e Contratos</sub></td>
-    <td align="center" width="20%"><strong>2. Orquestração IA</strong><br/><sub>Escopo Fechado</sub></td>
-    <td align="center" width="20%"><strong>3. Revisão de PR</strong><br/><sub>Diffs e Segurança</sub></td>
-    <td align="center" width="20%"><strong>4. Qualidade &amp; CI</strong><br/><sub>Testes E2E e WCAG</sub></td>
-    <td align="center" width="20%"><strong>5. Produção</strong><br/><sub>Railway / Vercel</sub></td>
-  </tr>
-</table>
+```mermaid
+flowchart LR
+    A["1. Especificação<br/>Arquitetura e Contratos"] --> B["2. Orquestração IA<br/>Escopo Fechado"]
+    B --> C["3. Revisão de PR<br/>Diffs e Segurança"]
+    C --> D["4. Qualidade e CI<br/>Testes E2E e WCAG"]
+    D --> E["5. Produção<br/>Railway / Vercel"]
+    E ~~~ F["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
+    style F fill:transparent,stroke:transparent
+```
 
 - **Arquitetura antes do código:** modelo de dados, contratos de API e critérios de aceite definidos antes de acionar agentes.
 - **Revisão crítica real:** todo diff gerado por IA é auditado quanto a regras de negócio, tratamento de erros, segurança (CSP, webhooks, autenticação) e paridade de banco.
